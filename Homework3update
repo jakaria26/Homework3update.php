@@ -1,0 +1,92 @@
+<?php
+
+
+/*
+CIS 215 Homework 3
+Author: Jakaria Ahmed Mahmud 
+Email: jmahmud@genesee.edu
+
+homework3.php contains the tasks outlined for loops, array. It contains a main function
+containing calls to all other functions.
+I use For and While loops respectively
+Function I use letter grade without plus minus.
+*/
+
+//For loop even number
+function even_number_for($n) {
+    $myarray = [];
+
+    for ($number = 1; $number<= $n; $number++) {
+        if ($number % 2 == 0) {
+            $myarray[] = $number;
+        };
+    };
+    return $myarray;
+};
+
+
+//While loop even number
+
+
+function even_number_while($n) {
+    $myarray = [];
+    $number = 1;
+
+    while ($number <= $n) {
+        if ($number % 2 == 0) {
+            $myarray[] = $number;
+        }
+        $number++;
+    }
+    return $myarray;
+}
+
+//For loop best .
+
+
+//While 1 to 30 that are divisible by 2 or 3 (or both!)
+function while_Echo_Two_Three(){
+    $myarray = array(1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30);
+    $myindex = 0;
+
+    while ($myindex < 30){
+        if (($myarray[$myindex] % 2) == 0){
+            echo $myarray[$myindex] . " ";
+        }
+        $myindex++;
+    }
+}
+
+while_Echo_Two_Three();
+
+//Count number of element
+
+
+
+$myarray = array("Apple","Banana", "Orange");
+echo "Total elements;".count($myarray);
+
+
+//Determine Letter Grade
+
+function determine_letter_grade ($score) {
+    if ($score>=92) {
+        echo"A";
+    }
+    elseif($score >=82) {
+        echo"B";
+    }
+    elseif ($score >=70) {
+        echo "C";
+    }
+
+    elseif($score >=60)
+        {
+            echo"F";
+        }
+}
+  echo determine_letter_grade($score=86);
+?>
+
+
+
